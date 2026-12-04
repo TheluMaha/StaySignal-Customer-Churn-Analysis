@@ -1,0 +1,11 @@
+     CustomerID,Gender,Age,Tenure,MonthlyCharges,Contract,PaymentMethod,Churn
+C001,Female,25,2,70,Month-to-month,Electronic check,Yes
+C002,Male,32,24,55,One year,Credit card,No
+C003,Female,45,5,85,Month-to-month,Bank transfer,Yes
+C004,Male,28,36,45,Two year,Credit card,No
+C005,Female,39,8,90,Month-to-month,Electronic check,Yes
+C006,Male,52,48,60,Two year,Bank transfer,No
+C007,Female,30,12,75,One year,Credit card,No
+C008,Male,41,3,95,Month-to-month,Electronic check,Yes
+C009,Female,35,30,50,Two year,Bank transfer,No
+C010,Male,27,6,80,Month-to-month,Electronic check,Yes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
